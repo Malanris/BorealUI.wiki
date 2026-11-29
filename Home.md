@@ -1,6 +1,6 @@
 # BorealUI
 
-[Русский](https://github.com/Malanris/BorealUI_Help/wiki/Home) · [English](https://github.com/Malanris/BorealUI_Help/wiki/Home#english)
+[Русский](https://github.com/Malanris/BorealUI/wiki/Home) · [English](https://github.com/Malanris/BorealUI/wiki/Home#english)
 
 BorealUI — интерфейс для World of Warcraft Retail на базе ShestakUI. Здесь собраны инструкции по настройке интерфейса и справочник игровых команд.
 
@@ -39,8 +39,8 @@ BorealUI is a World of Warcraft Retail interface based on ShestakUI. This wiki c
 
 ### Guides
 
-- [Settings](https://github.com/Malanris/BorealUI_Help/wiki/Settings) — tooltips, chat, action bars, and automation.
-- [Commands](https://github.com/Malanris/BorealUI_Help/wiki/Commands) — chat commands for setup, testing, and resetting settings.
+- [Settings](https://github.com/Malanris/BorealUI/wiki/Settings) — tooltips, chat, action bars, and automation.
+- [Commands](https://github.com/Malanris/BorealUI/wiki/Commands) — chat commands for setup, testing, and resetting settings.
 
 ### Reporting a bug
 
