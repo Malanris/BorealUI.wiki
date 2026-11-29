@@ -32,4 +32,4 @@ You can export your profile from the **Profile** menu in `/cfg` before resetting
 | `/testroll` | Show a test group-loot roll window |
 | `/teb` | Show the Blizzard extra action button for testing and positioning |
 
-[Back to the wiki home](https://github.com/Malanris/BorealUI_Help/wiki/Home#english) · [Settings](https://github.com/Malanris/BorealUI_Help/wiki/Settings)
+[Back to the wiki home](https://github.com/Malanris/BorealUI/wiki/Home#english) · [Settings](https://github.com/Malanris/BorealUI/wiki/Settings)
